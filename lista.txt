@@ -1,0 +1,16 @@
+# Conversaciones que se copian: una por linea, con el nombre tal como aparece en WhatsApp.
+# Basta con el comienzo del nombre si ningun otro chat empieza igual.
+# Las lineas que empiezan con # se ignoran.
+
+DIAS = 90
+
+# Conversaciones cuyos audios se transcriben en este Mac (separadas por coma).
+# Requiere whisper-cpp, ffmpeg y un modelo en la carpeta "modelos" (ver README).
+TRANSCRIBIR =
+
+# Conversaciones cuyos archivos (fotos, videos, audios, documentos) se respaldan
+# en la carpeta "archivos" (separadas por coma). Lo respaldado nunca se borra.
+ARCHIVOS =
+
+Nombre de una persona
+Nombre de un grupo
